@@ -50,7 +50,15 @@ h4{margin:0 0 8px;font-size:15px}
 #app{position:fixed;inset:0;display:flex;flex-direction:column;padding:env(safe-area-inset-top) env(safe-area-inset-right) 0 env(safe-area-inset-left);background:var(--bg)}
 #main{flex:1;min-height:0;min-width:0;display:flex;flex-direction:column}
 #top{flex:none;display:flex;align-items:center;gap:10px;padding:6px 12px;background:var(--p);border-bottom:1px solid var(--ln);min-height:50px}
-#top img{height:34px;width:34px;border-radius:8px;background:#000;object-fit:cover}
+#top img {
+  width: 46px;
+  height: 46px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: transparent;
+  padding: 2px;
+  flex-shrink: 0;
+}
 #top h1{font-size:16px;margin:0;white-space:nowrap}
 #top .sp{flex:1}
 .st{color:#2ecc71;font-weight:600;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:46vw}.st.off{color:var(--dm)}.st.busy{color:#e6a100}
